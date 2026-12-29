@@ -1,5 +1,5 @@
-Changes in this build
+== 7.86 (2026-12-19) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- fixed crash on window resize
+- fixed race in shutdown path
+- fixed HiDPI scaling
