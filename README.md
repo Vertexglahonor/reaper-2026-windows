@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 REAPER 2026 is version 7.86 of Cockos Incorporated's audio workstation, published on 13 November 2026. It is a single application that covers the whole chain: multitrack audio and MIDI recording, arrange-view editing, routing, processing, mixing and mastering. There is one build with the full feature set, no tier above it and no artificial limits on track count, sends, effects or scripts. The Windows download is about 17 MB for the x64 installer, 16 MB for the 32-bit build, and there is an arm64ec beta for Windows 11 on ARM.
@@ -25,7 +25,7 @@ The engine records and renders to WAV, AIFF, FLAC, MP3, OGG, Opus and other form
 ![REAPER 7.86 main window on Windows with the arrangement view, transport and tracks](screenshots/reaper-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -125,7 +125,7 @@ Use the download button on this page — it opens the REAPER 2026 7.86 offline i
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_reaper-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
